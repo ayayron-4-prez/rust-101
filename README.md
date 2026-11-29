@@ -1,6 +1,11 @@
 # Rust 101
 #Programming #Rust
 - My journey of learning **Rust**.
+- **Resources**:
+	- [Trevor Sullivan on YouTube](https://www.youtube.com/@TrevorSullivan).
+	- [Rustfinity](https://www.rustfinity.com/).
+	- [CodeWars](https://www.codewars.com/).
+	- [Coddy](https://coddy.tech/).
 
 ---
 ## Table of Contents
@@ -22,7 +27,7 @@
 
 ---
 ## 1. Intro to Rust
-- Rust is a systems programming language focused on **safety, speed, and concurrency**. It achieves memory safety without a garbage collector through its "*ownership and borrowing model*".
+- Rust is a systems programming language focused on **safety, speed, and concurrency**. It achieves memory safety without a garbage collector through its "*ownership and borrowing model*."
 - *"Everything in Rust is designed to blame you!"* The compiler enforces strict rules at compile time so you don't encounter undefined behavior or data races at runtime.
 - Rust acts as a formal system that classifies expressions by their types, dictating how data can be manipulated, ensuring program safety, and linking computation directly to formal logic. It draws heavily from *Functional Programming*:
 	FIXME: Add more for functions...
@@ -76,9 +81,8 @@ let float_to_int: i8 = fx as i8;
 - *Compund types* include:
 	- *Arrays*: Fixed size, homogeneous, stack-allocated collection of items.
 	- *Vectors*: Dynamic size, homogeneous, heap-allocated collection of items.
-
+****
 #### Example 3: Compound Types.
-- ...
 ```rust
 let arr: [u8; 6] = [1, 2, 3, 4, 5, 6];
 let slice = &arr[1..=4]; // Inclusive slice: [2, 3, 4, 5].
@@ -89,7 +93,7 @@ let vector: Vec<u8> = vec! [1, 2, 3, 4, 5, 6];
 - We can iterate over arrays and vectors using loops, which we'll cover later.
 
 ### 1.2. Ownership, Move Semantics, and the Borrow Checker
-> [!How does Rust's memory management differ from other languages?]
+> How does Rust's memory management differ from other languages?
 > - **C**: Manual memory management (`malloc`/`free`). Fast, but error-prone (use-after-free, double-free).
 > - **C++**: Manual + RAII + smart pointers. Powerful, but still allows dangling references.
 > - **Java/Python**: Garbage Collector (GC). Safe, but introduces runtime pauses and overhead.
@@ -162,5 +166,5 @@ let s_lit: &'static str = "World";
 ...
 ```
 
-### 2.2. Sum Types: Enums, Result, and Option
+### 2.2. Sum Types: Enums
 - ...
